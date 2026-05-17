@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     'devops automation'
   ],
   alternates: {
-    canonical: 'https://hasan-ashab.vercel.app/blog/devops-best-practices',
+    canonical: 'https://jerimy-gallagher.dev/blog/devops-best-practices',
   },
   openGraph: {
     title: 'Full Stack Best Practices 2024 - Complete Guide',

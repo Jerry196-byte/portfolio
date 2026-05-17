@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://hasan-ashab.vercel.app',
+    url: 'https://jerimy-gallagher.dev',
     title: 'Jerimy Gallagher - Full Stack Developer Portfolio',
     description: 'Experienced DevOps and Cloud Engineer specializing in AWS, Kubernetes, Docker, and CI/CD. View my portfolio showcasing cloud infrastructure projects.',
     siteName: 'Jerimy Gallagher Portfolio',
@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     ],
   },
   alternates: {
-    canonical: 'https://hasan-ashab.vercel.app',
+    canonical: 'https://jerimy-gallagher.dev',
   },
   verification: {
     google: 'wUvigUYIHyBvrQMmeBFTg5ixr4HDAdPcPPlyPJSzmc0',
@@ -87,11 +87,10 @@ export default function RootLayout({
     name: 'Jerimy Gallagher',
     jobTitle: 'Full Stack Developer',
     description: 'Experienced Full Stack Developer specializing in AWS, Kubernetes, Docker, and CI/CD automation',
-    url: 'https://hasan-ashab.vercel.app',
-    image: 'https://hasan-ashab.vercel.app/profile-pic.jpg',
+    url: 'https://jerimy-gallagher.dev',
+    image: 'https://jerimy-gallagher.dev/profile-pic.jpg',
     sameAs: [
-      'https://github.com/HasanAshab',
-      'https://linkedin.com/in/hasan-ashab',
+      'https://github.com/Jerry196-byte',
     ],
     knowsAbout: [
       'Full Stack Development',
@@ -119,7 +118,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <link rel="canonical" href="https://hasan-ashab.vercel.app" />
+        <link rel="canonical" href="https://jerimy-gallagher.dev" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="theme-color" content="#3b82f6" media="(prefers-color-scheme: light)" />
         <meta name="theme-color" content="#1e40af" media="(prefers-color-scheme: dark)" />
