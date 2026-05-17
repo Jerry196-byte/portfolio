@@ -260,14 +260,14 @@ export const NavbarLogo = ({ isScrolled }: { isScrolled: boolean }) => {
     >
       <Image
         src="/profile-pic.png"
-        alt="Hasan Ashab"
-        width={32}
-        height={32}
+        alt="Jerimy Gallagher"
+        width={64}
+        height={64}
         className="rounded-full"
       />
       {!isScrolled && (
-        <span title="Hasan Ashab" className="text-lg font-bold group-hover:text-red-500 transition-colors">
-          Hasan Ashab
+        <span title="Jerimy Gallagher" className="text-lg font-bold group-hover:text-red-500 transition-colors" style={{fontStyle:"italic"}}>
+          Jerimy Gallagher
         </span>
       )}
     </a>

@@ -55,7 +55,7 @@ export async function POST(req: Request) {
   try {
     const { error } = await resend.emails.send({
       from: `onboarding@resend.dev`,
-      to: ['hasanashab.18205@gmail.com'],
+      to: ['reyesgerimy196@gmail.com'],
       replyTo: email,
       subject: sanitizedSubject,
       html: `

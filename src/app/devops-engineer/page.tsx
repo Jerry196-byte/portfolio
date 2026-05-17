@@ -2,17 +2,17 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'DevOps Engineer - Hasan Ashab | AWS, Kubernetes, CI/CD Expert',
-  description: 'Professional DevOps engineer specializing in AWS cloud infrastructure, Kubernetes orchestration, Docker containerization, and CI/CD pipeline automation. Hire experienced DevOps consultant.',
+  title: 'Full Stack Developer - Jerimy Gallagher | AWS, Kubernetes, CI/CD Expert',
+  description: 'Professional Full Stack Developer specializing in AWS cloud infrastructure, Kubernetes orchestration, Docker containerization, and CI/CD pipeline automation. Hire experienced DevOps consultant.',
   keywords: [
-    'devops engineer',
+    'Full Stack Developer',
     'aws devops',
     'kubernetes engineer', 
     'docker specialist',
     'ci cd pipeline',
     'infrastructure automation',
     'cloud devops',
-    'devops consultant',
+    'full stack developer',
     'terraform expert',
     'ansible automation'
   ],
@@ -27,17 +27,17 @@ export default function DevOpsEngineerPage() {
       <div className="container mx-auto px-4 py-16 max-w-4xl">
         <header className="mb-12">
           <h1 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-            DevOps Engineer - Hasan Ashab
+            Full Stack Developer - Jerimy Gallagher
           </h1>
           <p className="text-xl text-muted-foreground leading-relaxed">
-            Experienced DevOps engineer specializing in cloud infrastructure automation, 
+            Experienced Full Stack Developer specializing in cloud infrastructure automation, 
             containerization, and continuous integration/deployment pipelines.
           </p>
         </header>
 
         <main>
           <section className="mb-12">
-            <h2 className="text-3xl font-semibold mb-6 text-foreground">DevOps Expertise</h2>
+            <h2 className="text-3xl font-semibold mb-6 text-foreground">Full Stack Expertise</h2>
             <div className="grid md:grid-cols-2 gap-8">
               <div>
                 <h3 className="text-xl font-semibold mb-4 text-primary">Cloud Platforms</h3>
@@ -100,10 +100,10 @@ export default function DevOpsEngineerPage() {
           </section>
 
           <section className="mb-12">
-            <h2 className="text-3xl font-semibold mb-6 text-foreground">Why Choose Me as Your DevOps Engineer?</h2>
+            <h2 className="text-3xl font-semibold mb-6 text-foreground">Why Choose Me as Your Full Stack Developer?</h2>
             <div className="space-y-4 text-muted-foreground">
               <p>
-                As a dedicated DevOps engineer, I bring a comprehensive understanding of both 
+                As a dedicated Full Stack Developer, I bring a comprehensive understanding of both 
                 development and operations, enabling seamless collaboration between teams and 
                 faster, more reliable software delivery.
               </p>

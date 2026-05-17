@@ -24,49 +24,51 @@ export const timelineData: TimelineItem[] = [
   {
     id: 1,
     type: 'work',
-    title: 'DevOps Engineer (Intern)',
+    title: 'Full Stack Developer Intern',
     company: 'Elevate Labs',
     location: 'Remote',
     imageURL: '/elevatelabs.jpg',
-    date: 'Sep 2025 - Present',
-    description: 'Working on real-time projects to gain hands-on experience in modern DevOps practices.',
+    date: 'Oct 2023 – Present',
+    description: 'Working on real-time projects to gain hands-on experience in modern Full Stack practices.',
     achievements: [
-      "Setting up and automating CI/CD pipelines with GitHub Actions",
-      "Implementing containerization workflows using Docker",
-      "Exploring orchestration with Kubernetes for scalable deployments",
-      "Deploying applications to cloud environments (AWS & Azure)",
-      "Applying Infrastructure as Code (IaC) principles with Terraform and Ansible",
-      "Configuring monitoring & observability using Prometheus and Grafana",
+      " Optimized frontend rendering and backend performance reducing response latency by 50% during peak operational workloads.",
+      " Built reusable backend modules and deployment pipelines reducing release issues by 25% across production environments.",
+      " Introduced containerized testing workflows improving collaboration efficiency and deployment consistency for engineering teams.",
+      " Deploying applications to cloud environments (AWS & Azure)",
     ],
     icon: <FaCode className="w-6 h-6 text-primary" />,
     companyIcon: <FaLaptopCode className="w-8 h-8 text-blue-500" />,
   },
   {
     id: 2,
-    type: 'project',
-    title: 'DevOps Independent Projects',
+    type: 'work',
+    title: 'Full Stack Developer - Personal Projects',
     company: 'Self-Driven Projects',
     location: 'Remote',
-    imageURL: '/devops-independent-timeline.png',
-    date: 'Apr 2024 - Aug 2025',
-    description: 'Focused on upskilling in DevOps and Cloud by building personal projects and labs.',
-    achievements: [],
+    date: 'May 2019 – Oct 2023',
+    description: 'Focused on upskilling in Full Stack development by building personal projects and labs.',
+    achievements: [
+      " Developed scalable APIs and frontend systems improving maintainability and reducing production defects by 30%.",
+      " Introduced containerized deployment workflows using Docker and Kubernetes, improving infrastructure consistency across environments.",
+      " Optimized database integrations and backend processing improving transactional performance under high-volume production workloads.",
+    ],
     icon: <FaBook className="w-6 h-6 text-secondary" />,
     companyIcon: <FaLaptopCode className="w-8 h-8 text-gray-500" />,
+    imageURL: '/three-tier-azure.png',
   },
   {
     id: 3,
     type: 'work',
-    title: 'Backend Developer (Freelance)',
+    title: 'Full Stack Developer',
     company: 'Fiverr',
     location: 'Remote',
     imageURL: '/fiverr.png',
-    date: 'Feb 2021 - Mar 2024',
+    date: 'Dec 2016 – May 2019',
     description: 'Developed RESTful APIs, databases, and web applications for clients.',
     achievements: [
-      'Built and maintained RESTful APIs with Django REST Framework and Node.js',
-      'Designed database schemas (MySQL, PostgreSQL) and implemented authentication/authorization (JWT, OAuth2)',
-      'Deployed projects on AWS/DigitalOcean with basic CI pipelines for delivery',
+      ' Architected distributed applications using React, TypeScript, Node.js, and Python, improving platform scalability across multiple production systems.',
+      ' Developed reusable frontend components reducing duplicated implementation efforts by 35% across client-facing applications.',
+      ' Designed secure backend APIs and microservices processing over 1M+ financial transactions within distributed environments. reducing release issues by 25% across production environments.',
     ],
     icon: <FaCode className="w-6 h-6 text-primary" />,
     companyIcon: <FaLaptopCode className="w-8 h-8 text-blue-500" />,
@@ -133,10 +135,10 @@ const Timeline: FC = () => {
         <div className="absolute top-60 left-20 w-20 h-20 bg-blue-500/20 rounded-lg rotate-45 animate-bounce"></div>
         <div className="absolute bottom-40 right-1/4 w-16 h-16 bg-primary/15 rounded-full animate-ping"></div>
         <div className="absolute bottom-20 left-1/3 w-24 h-24 bg-blue-400/10 rounded-lg rotate-12 float-animation"></div>
-        
+
         {/* Grid Pattern */}
         <div className="absolute inset-0 bg-[linear-gradient(rgba(59,130,246,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(59,130,246,0.03)_1px,transparent_1px)] bg-[size:50px_50px]"></div>
-        
+
         {/* Gradient Orbs */}
         <div className="absolute top-1/3 right-1/2 translate-x-1/2 w-96 h-96 bg-gradient-to-r from-primary/20 via-blue-500/10 to-transparent rounded-full blur-3xl"></div>
         <div className="absolute bottom-1/3 left-1/4 w-80 h-80 bg-gradient-to-l from-blue-400/15 via-primary/10 to-transparent rounded-full blur-2xl"></div>
@@ -158,7 +160,7 @@ const Timeline: FC = () => {
           </p>
         </motion.div>
 
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}

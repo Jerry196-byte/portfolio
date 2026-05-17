@@ -95,7 +95,7 @@ const HeroContentWithAnalytics: FC = () => {
         <div className="relative">
           <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-black tracking-tight">
             <span className="bg-gradient-to-r from-foreground via-primary to-blue-500 bg-clip-text text-transparent">
-              Hasan Ashab
+              Jerimy Gallagher
             </span>
           </h1>
 
@@ -109,7 +109,7 @@ const HeroContentWithAnalytics: FC = () => {
           <div className="absolute inset-0 bg-gradient-to-r from-primary/10 via-blue-500/10 to-primary/10 rounded-2xl blur-xl"></div>
           <div className="relative bg-card/40 backdrop-blur-sm border border-primary/20 rounded-2xl p-6 shadow-2xl">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold bg-gradient-to-r from-primary via-blue-500 to-primary bg-clip-text text-transparent mb-3">
-              DevOps & Cloud Engineer
+              Full Stack Developer
             </h2>
             <div className="w-24 h-1 bg-gradient-to-r from-primary to-blue-500 rounded-full mx-auto"></div>
           </div>

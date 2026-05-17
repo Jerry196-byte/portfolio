@@ -10,12 +10,12 @@ import { TrackableElement, TrackableContact } from '@/components/analytics/Track
 const Footer: FC = () => {
   const socialLinks = [
     {
-      href: 'https://github.com/HasanAshab',
+      href: 'https://github.com/Jerry196-byte',
       icon: <RxGithubLogo className="w-5 h-5" />,
       label: 'GitHub',
     },
     {
-      href: 'https://www.linkedin.com/in/hasan-ashab/',
+      href: 'https://www.linkedin.com/in/Jerry196-byte/',
       icon: <FaLinkedin className="w-5 h-5" />,
       label: 'LinkedIn',
     },
@@ -29,9 +29,9 @@ const Footer: FC = () => {
   ]
 
   const servicesLinks = [
-    { name: 'DevOps Engineer', href: '/devops-engineer' },
-    { name: 'Cloud Engineer', href: '/cloud-engineer' },
-    { name: 'DevOps Best Practices', href: '/blog/devops-best-practices' },
+    { name: 'Full Stack Developer', href: '/full-stack-developer' },
+    { name: 'Software Engineer', href: '/software-engineer' },
+    { name: 'Web Developer', href: '/blog/devops-best-practices' },
   ]
 
   const containerVariants = {
@@ -62,10 +62,10 @@ const Footer: FC = () => {
           animate="visible"
         >
           <motion.div className="space-y-4" variants={childVariants}>
-            <h1 title="Hasan Ashab" className="text-2xl font-extrabold bg-clip-text">Hasan Ashab</h1>
+            <h1 title="Jerimy Gallagher" className="text-2xl font-extrabold bg-clip-text">Jerimy Gallagher</h1>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              DevOps & Cloud Engineer specializing in AWS, Kubernetes, Docker, and CI/CD automation. 
-              Building scalable infrastructure aligned with company requirements.
+              Full Stack Developer specializing in modern web technologies and cloud infrastructure.
+              Building scalable applications aligned with business requirements.
             </p>
           </motion.div>
 
@@ -133,7 +133,7 @@ const Footer: FC = () => {
             </div>
             <div className="mt-4">
               <p className="text-xs text-muted-foreground">
-                Keywords: DevOps Portfolio, Cloud Engineer, AWS, Kubernetes, Docker, CI/CD
+                Keywords: Full Stack Developer Portfolio, Software Engineer, AWS, Kubernetes, Docker, CI/CD
               </p>
             </div>
           </motion.div>

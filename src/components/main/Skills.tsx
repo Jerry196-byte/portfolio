@@ -83,7 +83,7 @@ const Skills = () => {
           Technical Skills
         </h2>
         <p className="text-lg text-muted-foreground font-medium">
-          A curated selection of my expertise in DevOps and Cloud Computing
+          A curated selection of my expertise in Full Stack Development
         </p>
       </motion.div>
 

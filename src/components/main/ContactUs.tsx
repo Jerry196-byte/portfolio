@@ -135,10 +135,10 @@ const ContactUs: FC = () => {
               <div className="space-y-5 text-foreground">
                 <div className="flex items-center gap-3">
                   <FaEnvelope className="text-primary text-lg" />
-                  <span className="text-sm font-medium select-text">hasanashab.18205@gmail.com</span>
+                  <span className="text-sm font-medium select-text">reyesgerimy196@gmail.com</span>
                   <button
                     title="Copy email address"
-                    onClick={() => copyToClipboard('hasanashab.18205@gmail.com', 'Email')}
+                    onClick={() => copyToClipboard('reyesgerimy196@gmail.com', 'Email')}
                     className="text-muted-foreground hover:text-primary transition"
                     aria-label="Copy email"
                   >
@@ -146,20 +146,8 @@ const ContactUs: FC = () => {
                   </button>
                 </div>
                 <div className="flex items-center gap-3">
-                  <FaSquarePhone className="text-primary text-lg" />
-                  <span className="text-sm font-medium select-text">+880 16273 18919</span>
-                  <button
-                    title="Copy phone number"
-                    onClick={() => copyToClipboard('+880 16273 18919', 'Phone number')}
-                    className="text-muted-foreground hover:text-primary transition"
-                    aria-label="Copy phone number"
-                  >
-                    <FaRegCopy />
-                  </button>
-                </div>
-                <div className="flex items-center gap-3">
                   <FaMapMarkerAlt className="text-primary text-lg" />
-                  <span className="text-sm font-medium select-text">Dhaka, Bangladesh</span>
+                  <span className="text-sm font-medium select-text">Sligo, Ireland</span>
                 </div>
               </div>
             </motion.div>

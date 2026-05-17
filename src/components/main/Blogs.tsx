@@ -108,7 +108,7 @@ export function BlogsSection() {
             My Recent Blogs ✍️
           </h2>
           <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
-            Insights, tutorials, and thoughts on DevOps, cloud technologies, and software development.
+            Insights, tutorials, and thoughts on Full-Stack, and Software development.
           </p>
         </motion.div>
 

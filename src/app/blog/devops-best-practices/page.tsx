@@ -2,8 +2,8 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 
 export const metadata: Metadata = {
-  title: 'DevOps Best Practices 2024 - Complete Guide by Hasan Ashab',
-  description: 'Comprehensive guide to DevOps best practices including CI/CD, infrastructure as code, monitoring, and security. Learn from experienced DevOps engineer Hasan Ashab.',
+  title: 'Full Stack Best Practices 2024 - Complete Guide by Jerimy Gallagher',
+  description: 'Comprehensive guide to Full Stack best practices including CI/CD, infrastructure as code, monitoring, and security. Learn from experienced DevOps engineer Jerimy Gallagher.',
   keywords: [
     'devops best practices',
     'ci cd best practices',
@@ -18,11 +18,11 @@ export const metadata: Metadata = {
     canonical: 'https://hasan-ashab.vercel.app/blog/devops-best-practices',
   },
   openGraph: {
-    title: 'DevOps Best Practices 2024 - Complete Guide',
-    description: 'Comprehensive guide to DevOps best practices including CI/CD, infrastructure as code, monitoring, and security.',
+    title: 'Full Stack Best Practices 2024 - Complete Guide',
+    description: 'Comprehensive guide to Full Stack best practices including CI/CD, infrastructure as code, monitoring, and security.',
     type: 'article',
     publishedTime: '2024-01-15T00:00:00.000Z',
-    authors: ['Hasan Ashab'],
+    authors: ['Jerimy Gallagher'],
   },
 }
 
@@ -33,31 +33,29 @@ export default function DevOpsBestPracticesPage() {
         <article>
           <header className="mb-12">
             <h1 className="text-4xl md:text-5xl font-bold mb-6 text-foreground">
-              DevOps Best Practices: A Complete Guide for 2024
+              Full Stack Best Practices: A Complete Guide for 2023
             </h1>
             <div className="flex items-center gap-4 text-muted-foreground mb-6">
-              <span>By Hasan Ashab</span>
+              <span>By Jerimy Gallagher</span>
               <span>•</span>
-              <time dateTime="2024-01-15">January 15, 2024</time>
+              <time dateTime="2023-12-15">December 15, 2023</time>
               <span>•</span>
               <span>15 min read</span>
             </div>
             <p className="text-xl text-muted-foreground leading-relaxed">
-              Discover the essential DevOps best practices that will transform your software 
+              Discover the essential Full Stack best practices that will transform your software 
               delivery pipeline, improve team collaboration, and accelerate your deployment cycles.
             </p>
           </header>
 
           <main className="prose prose-lg max-w-none dark:prose-invert">
             <section className="mb-12">
-              <h2 className="text-3xl font-semibold mb-6 text-foreground">What is DevOps?</h2>
+              <h2 className="text-3xl font-semibold mb-6 text-foreground">What is Full Stack Development?</h2>
               <p className="text-muted-foreground mb-4">
-                DevOps is a cultural and technical movement that emphasizes collaboration between 
-                development and operations teams. It aims to shorten the development lifecycle 
-                while delivering features, fixes, and updates frequently and reliably.
+                Full Stack Development refers to the ability to work on both the frontend and backend of a web application. It involves understanding and implementing technologies across the entire development stack.
               </p>
               <p className="text-muted-foreground">
-                As a DevOps engineer with years of experience implementing these practices across 
+                As a Full Stack developer with years of experience implementing these practices across 
                 various organizations, I've seen firsthand how the right approach can transform 
                 entire development workflows.
               </p>
@@ -209,7 +207,7 @@ export default function DevOpsBestPracticesPage() {
                 href="/#contact"
                 className="inline-flex items-center px-6 py-3 bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 transition-colors"
               >
-                Get DevOps Consultation
+                Get Full Stack Consultation
               </Link>
             </section>
           </main>
